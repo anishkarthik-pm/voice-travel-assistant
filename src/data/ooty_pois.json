@@ -1,0 +1,115 @@
+[
+    {
+        "id": "botanical_gardens",
+        "name": "Government Botanical Gardens",
+        "type": "Nature",
+        "description": "A vast garden established in 1848, featuring exotic plants, a fossilized tree, and a glass house.",
+        "duration_hours": 2,
+        "best_time": "Morning",
+        "opens": "07:00",
+        "closes": "18:00",
+        "popularity": 10,
+        "tags": [
+            "flowers",
+            "park",
+            "walking",
+            "photography"
+        ]
+    },
+    {
+        "id": "ooty_lake",
+        "name": "Ooty Lake & Boat House",
+        "type": "Activity",
+        "description": "Artificial lake built by John Sullivan in 1824. Popular for boating and the adjacent deer park.",
+        "duration_hours": 1.5,
+        "best_time": "Evening",
+        "opens": "09:00",
+        "closes": "18:00",
+        "popularity": 9,
+        "tags": [
+            "boating",
+            "kids",
+            "lake"
+        ]
+    },
+    {
+        "id": "doddabetta",
+        "name": "Doddabetta Peak",
+        "type": "Nature",
+        "description": "The highest peak in the Nilgiris (2,637m). Offers panoramic views of the valley.",
+        "duration_hours": 1.5,
+        "best_time": "Morning",
+        "opens": "07:00",
+        "closes": "18:00",
+        "popularity": 9,
+        "tags": [
+            "viewpoint",
+            "trekking",
+            "highest peak"
+        ]
+    },
+    {
+        "id": "rose_garden",
+        "name": "Government Rose Garden",
+        "type": "Nature",
+        "description": "Home to over 20,000 varieties of roses. Best visited during the peak flowering season.",
+        "duration_hours": 1,
+        "best_time": "Afternoon",
+        "opens": "07:30",
+        "closes": "18:30",
+        "popularity": 8,
+        "tags": [
+            "flowers",
+            "garden",
+            "romantic"
+        ]
+    },
+    {
+        "id": "tea_factory",
+        "name": "Tea Factory and Museum",
+        "type": "Heritage",
+        "description": "Learn about tea processing from leaf to cup and enjoy a tasting session.",
+        "duration_hours": 1,
+        "best_time": "Afternoon",
+        "opens": "09:00",
+        "closes": "18:00",
+        "popularity": 8,
+        "tags": [
+            "tea",
+            "museum",
+            "shopping"
+        ]
+    },
+    {
+        "id": "toy_train",
+        "name": "Nilgiri Mountain Railway",
+        "type": "Heritage",
+        "description": "A UNESCO World Heritage site. The toy train ride offers spectacular views of the mountains.",
+        "duration_hours": 4,
+        "best_time": "Day",
+        "opens": "07:00",
+        "closes": "17:00",
+        "popularity": 10,
+        "tags": [
+            "train",
+            "scenic",
+            "unesco"
+        ]
+    },
+    {
+        "id": "emerald_lake",
+        "name": "Emerald Lake",
+        "type": "Nature",
+        "description": "A serene and less crowded lake located in the Emerald Village, perfect for a quiet picnic.",
+        "duration_hours": 2,
+        "best_time": "Morning",
+        "opens": "06:00",
+        "closes": "18:00",
+        "popularity": 7,
+        "tags": [
+            "peaceful",
+            "lake",
+            "picnic"
+        ]
+    }
+]

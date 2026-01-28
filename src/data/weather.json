@@ -1,0 +1,28 @@
+{
+    "Ooty": {
+        "current": {
+            "temp": 18,
+            "condition": "Cloudy"
+        },
+        "forecast": [
+            {
+                "day": "Day 1",
+                "temp": 19,
+                "condition": "Partly Cloudy",
+                "rain_chance": 10
+            },
+            {
+                "day": "Day 2",
+                "temp": 17,
+                "condition": "Light Rain",
+                "rain_chance": 60
+            },
+            {
+                "day": "Day 3",
+                "temp": 18,
+                "condition": "Sunny",
+                "rain_chance": 5
+            }
+        ]
+    }
+}

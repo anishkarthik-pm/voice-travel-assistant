@@ -1,0 +1,118 @@
+.voice-interface-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-md);
+    margin: var(--spacing-md) 0;
+    width: 100%;
+    max-width: 400px;
+    align-self: center;
+}
+
+.mic-wrapper {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mic-button {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all var(--transition-normal);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mic-button:hover:not(:disabled) {
+    transform: scale(1.05);
+    background: var(--accent-primary);
+}
+
+.mic-button.listening {
+    background: var(--error);
+    box-shadow: 0 0 15px var(--error);
+}
+
+.mic-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.pulse-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 2px solid var(--error);
+    animation: pulse 1.5s infinite;
+    opacity: 0;
+}
+
+@keyframes pulse {
+    0% {
+        width: 60px;
+        height: 60px;
+        opacity: 1;
+    }
+
+    100% {
+        width: 120px;
+        height: 120px;
+        opacity: 0;
+    }
+}
+
+.status-text {
+    margin-top: var(--spacing-md);
+    text-align: center;
+    min-height: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.live-transcript {
+    font-size: 0.9rem;
+    color: var(--text-accent);
+    margin-top: 0.25rem;
+    font-style: italic;
+}
+
+.listening-text {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.processing-text {
+    color: var(--accent-primary);
+    animation: blink 1s infinite;
+}
+
+.idle-text {
+    color: var(--text-secondary);
+}
+
+.error-text {
+    color: var(--error);
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.5;
+    }
+}
